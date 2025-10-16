@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/app/build.gradle">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/build.gradle" />
+              <option name="updatedContent" value="// ...existing code...&#10;dependencies {&#10;    // ...existing code...&#10;    // CameraX 核心库（相机控制）&#10;    implementation &quot;androidx.camera:camera-core:1.3.0&quot;&#10;    implementation &quot;androidx.camera:camera-camera2:1.3.0&quot;&#10;    implementation &quot;androidx.camera:camera-lifecycle:1.3.0&quot;&#10;    implementation &quot;androidx.camera:camera-view:1.3.0&quot; // 预览控件&#10;&#10;    // ML Kit 二维码识别&#10;    implementation &quot;com.google.mlkit:barcode-scanning:17.2.0&quot;&#10;    // ...existing code...&#10;}&#10;// ...existing code...&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
